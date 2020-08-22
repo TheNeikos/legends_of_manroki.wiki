@@ -1,1 +1,9 @@
-Welcome to the legends_of_manroki wiki!
+Fronts
+======
+
+The Energy Crisis
+-----------------
+Type: *Adventure Front*
+Dangers:
+
+-
