@@ -13,7 +13,7 @@ Dangers:
           you restore power successfully. * On a 7-9 you manage to turn it on,
           but it is unstable. * On a miss, you hear a loud bang and the smell
           of acrid smoke fills the room.
-        - _When you enter a secure room for the first time_, roll+WIS: * On a 10+
+        - _When you enter a room filled with security robots for the first time_, roll+WIS: * On a 10+
           the room accepts you as an authorized person. * On a 7-9 you are accepted
           but one privilege is revoked, pick one:
             - You cannot speak
@@ -35,4 +35,7 @@ Impending Doom: *The current way of life of the [Volans](volans) is disrupted, a
 have to travel to another pod of life, outside of its live-giving reaches*
 
 Stakes:
-    - Will the party decide to re-activate the pod after learning of its secrets?
+    - Will the party re-active the pod to save the village?
+    - How will the party respond to learning the truth about the pods?
+    - Will they be able to convince the village to stay (if they re-activate the pod) or leave (if
+      they don't/destroy it)
