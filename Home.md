@@ -11,10 +11,10 @@ was slowly restored. The right mix of oxygen,
 Campaign Fronts
 ===============
 
-- [ ] [Otherworldy Invaders](Otherworldy Invaders)
-- [ ] [Worldly Inhibitors](Worldly Invaders)
+- [ ] [Otherworldy Invaders](Otherworldy%20Invaders)
+- [ ] [Worldly Inhibitors](Worldly%20Invaders)
 
 Adventure Fronts
 ================
 
-- [ ] [Energy Crysis](Energy Crysis)
+- [ ] [Energy Crysis](Energy%20Crysis)
