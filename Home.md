@@ -1,25 +1,20 @@
-Fronts
-======
 
-The Energy Crisis
------------------
-Type: *Adventure Front*
+# Campaign
 
-Dangers:
+The campaign itself is about Earth, thousands of years into the future. The [Ukru](ukru)
+have killed all life on it. All life? No, the precursors have managed to create a vault just
+big enough to safekeep the DNA of most living organisms. Then, they built machines all over the world.
+Deep inside the earth, they waited for thousands of years, waiting to emerge to re-seed life.
+This happened 438 years ago. Large towers broke through the earth and started work. First, the atmosphere
+was slowly restored. The right mix of oxygen,
 
-- "Cell Energy Failover"
-    - The energy cells powering the pods of life are running out
-    - It has shut down and requires that its power be restored before
-      its failure cascades further.
-    - **Custom Move**:
-        - _When you try to restore power to the grid_, roll+INT: *On a 10+
-          you restore power successfully. * On a 7-9 you manage to turn it on,
-          but it is unstable. * On a miss, you hear a loud bang and the smell
-          of acrid smoke fills the room.
-        - _When you enter a secure room for the first time_, roll+WIS: * On a 10+
-          the room accepts you as an authorized person. * On a 7-9 you are accepted
-          but one privilege is revoked, pick one:
-            - You cannot speak
-            - You cannot walk or run standing
-            - You cannot fight
-          * On a 6-, the room sees you as unthrustworthy and will deny you access.
+
+Campaign Fronts
+===============
+
+- [ ] [Outerwordly Invaders](otherworldy_invaders)
+
+Adventure Fronts
+================
+
+- [ ] [Energy Crysis](energy_crysis)
