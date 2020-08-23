@@ -1,4 +1,4 @@
-Otherworldly Invaders
+Worldly Inhibitors
 ----------------------------
 Type: *Campaign Front*
 
