@@ -11,7 +11,7 @@ was slowly restored. The right mix of oxygen,
 Campaign Fronts
 ===============
 
-- [ ] [Otherworldy Invaders](Otherwordly%20Invaders)
+- [ ] [Otherwordly Invaders](Otherwordly%20Invaders)
 - [ ] [Worldly Inhibitors](Worldly%20Invaders)
 
 Adventure Fronts

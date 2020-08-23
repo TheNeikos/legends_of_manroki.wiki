@@ -1,5 +1,3 @@
-Worldly Inhibitors
-----------------------------
 Type: *Campaign Front*
 
 Dangers:

@@ -1,5 +1,3 @@
-Otherworldly Invaders
-----------------------------
 Type: *Campaign Front*
 
 Dangers:
