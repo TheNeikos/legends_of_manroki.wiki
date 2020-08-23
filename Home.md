@@ -1,4 +1,3 @@
-
 # Campaign
 
 The campaign itself is about Earth, thousands of years into the future. The [Ukru](ukru)
@@ -12,10 +11,10 @@ was slowly restored. The right mix of oxygen,
 Campaign Fronts
 ===============
 
-- [ ] [Otherworldy Invaders](otherworldy_invaders)
-- [ ] [Worldly Inhibitors](worldly_invaders)
+- [ ] [Otherworldy Invaders](Otherworldy Invaders)
+- [ ] [Worldly Inhibitors](Worldly Invaders)
 
 Adventure Fronts
 ================
 
-- [ ] [Energy Crysis](energy_crysis)
+- [ ] [Energy Crysis](Energy Crysis)
