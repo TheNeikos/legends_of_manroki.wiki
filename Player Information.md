@@ -41,7 +41,7 @@ But overall there is not much work to do, baking a simple bread comes easily to 
 perfected their craft over the past decades. They learned it from the previous bakers, who
 had learned it from the previous ones and those had learned it from the first ones.
 
-As a leisure many have taken up crafts to decorate the village, or sparring with weapons made from
+As leisure many have taken up crafts to decorate the village, or sparring with weapons made from
 wood. Regularly a small tournament is held, where amicable differences are fought out. The feast
 afterwards makes sure that any feelings or bruises evaporate.
 
