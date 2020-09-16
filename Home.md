@@ -8,6 +8,10 @@ happened 438 years ago. Large towers broke through the earth and started work. F
 was slowly restored. The right mix of nitrogen, oxygen and carbon dioxide as well as all its trace
 materials. Then, the first spores, seedlings and other plants got planted into the ground.
 
+Player Information
+==================
+
+- [Player Information](Player%20Information)
 
 Campaign Fronts
 ===============

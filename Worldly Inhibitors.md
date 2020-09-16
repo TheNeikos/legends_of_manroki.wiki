@@ -16,3 +16,10 @@ Grim Portents:
 - [ ] Precursor tech is breaking down
 - [ ] Precursor tech is actively fighting back
 - [ ] Precursor tech is attacking humans
+
+Impending Doom: Humanity is reduced to a fraction of its current population, as several of the pods of life
+will be destroyed.
+
+Stakes:
+    - Will Otris stay hidden?
+    - Will the tech get destroyed?
