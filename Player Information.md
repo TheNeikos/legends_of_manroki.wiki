@@ -26,7 +26,7 @@ ancestors..., well those that came before you. It takes about two days to cross 
 walking at a brisk pace. The area outside is dead. Anyone who has ventured so far as to lose track
 of the greenland has died, never to return.
 
-Your tribe has always had a population of 148, of all races and gender. When someone dies of old age
+Your tribe has always had a population of 148, of all forms and gender. When someone dies of old age
 or illness they were reborn in a new body several months later. Although, no one remembers this
 process and are of a completely new and different form. The new arrival gets a similar name is
 taught to the former member's place in the tribe.
@@ -40,3 +40,13 @@ Work in the tribe is split up fairly, those who do best in any given activity ar
 But overall there is not much work to do, baking a simple bread comes easily to the bakers who
 perfected their craft over the past decades. They learned it from the previous bakers, who
 had learned it from the previous ones and those had learned it from the first ones.
+
+As a leisure many have taken up crafts to decorate the village, or sparring with weapons made from
+wood. Regularly a small tournament is held, where amicable differences are fought out. The feast
+afterwards makes sure that any feelings or bruises evaporate.
+
+Food and water exists in abundance, the forests are thick and populated by animals of all sizes.
+None are more dangerous than a wolf. Wolves also stay away from the village, having enough prey
+to hunt and space to live in. The water itself comes from the stone in the village center. It is
+of a similar stone as the pods of life, and every day water simply flows out of a crooked tip. This
+water is then caught in buckets and bowls to be rationed for everyone.
