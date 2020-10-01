@@ -4,7 +4,7 @@ First, tell the player this:
 > Soon you discovered the world around you, its size, the possibilities, and its dangers.
 > You found a place in your tribe, working with wood, tailoring clothes, repairing buildings.
 > This had been going on for at least 5 generations. You see child, everytime someone dies in
-> from the Volans, they are reincarnated, reborn! So that your number may always be 148.
+> the tribe of the Volans, they are reincarnated, reborn! So that your number may always be 148.
 >
 > The spire in the middle of the town had always glowed in a greenish color. It's low humming
 > soothing children in the night, and reminding everyone of its life-giving presence. But things
