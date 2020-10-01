@@ -1,0 +1,7 @@
+### Data Device
+
+It was given to the tribe by the Elder "Kirstine Buhl", as a last ditch effort to save the tribe should something happen.
+
+It has the following data:
+
+- Recording on Day <missing data> 65AH: You hear a voice of a man: "No, you cannot let them know. They might misuse it, and <missing data>", followed by a woman retorting: "But they have to! What if <missing data> puts them in danger? They _deserve_ to know." A slap can be heard, followed by the man threatening her. "No, you know about <missing> and <missing data>..." the recording ends.
